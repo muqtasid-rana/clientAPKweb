@@ -1,0 +1,12 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/privacy-policy", "destination": "/privacy-polices", "permanent": true },
+    { "source": "/privacy", "destination": "/privacy-polices", "permanent": true },
+    { "source": "/terms", "destination": "/terms-and-condition", "permanent": true },
+    { "source": "/terms-and-conditions", "destination": "/terms-and-condition", "permanent": true },
+    { "source": "/delete-account", "destination": "/account-deletion", "permanent": true },
+    { "source": "/account-delete", "destination": "/account-deletion", "permanent": true }
+  ]
+}
