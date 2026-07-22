@@ -38,4 +38,4 @@ Once deployed, use these in the Play Console:
 
 ## Contact
 
-mmuqtasidrana@gmail.com
+abdullaheservices@gmail.com
